@@ -1,0 +1,14 @@
+---
+title: "estudio.Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-02"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+HOLAAAA. Estoy haciendo mi primer simulacro de GitHub porque la semana que viene tengo una prueba. jiji
